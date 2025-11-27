@@ -22,7 +22,7 @@ int f(int* arr, int size) {
 	cout << "S: " << s << endl;
 	for (int i = 0; i < s; i++) {
 		cout << arr[i] << ' ';
-	}
+	}/////
 }*/
 
 int task10(const int* arr, int size) {
